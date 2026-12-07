@@ -1,0 +1,28 @@
+{
+  "name": "modelos-contratos-de-trabajo-espana-parte-6",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Contratación laboral: 32 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (contratos indefinidos, temporales y formativos, fijos discontinuos, información al trabajador, ETT, relaciones especiales). Parte 6 de 6: contratos, cláusulas y anexos (parte), cartas y comunicaciones a la plantilla, escritos y solicitudes, documentos, certificados y modelos oficiales. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-contratos-de-trabajo-espana-parte-6",
+      "source": "./",
+      "description": "Contratación laboral: 32 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (contratos indefinidos, temporales y formativos, fijos discontinuos, información al trabajador, ETT, relaciones especiales). Parte 6 de 6: contratos, cláusulas y anexos (parte), cartas y comunicaciones a la plantilla, escritos y solicitudes, documentos, certificados y modelos oficiales. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "contratacion-laboral"
+      ]
+    }
+  ]
+}
